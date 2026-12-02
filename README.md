@@ -3,8 +3,7 @@
 Code for the paper by Yijun Wang, Mihai Bâce and Maria Torres Vega (KU Leuven), submitted to *Virtual Reality* (Springer).
 
 The paper detects the current cybersickness (CS) level (None, Low, Medium, High) from windows of about 3 s of
-eye-tracking and head-tracking data recorded by the built-in sensors of a head-mounted display. Its main method,
-incremental personalization, adapts an XGBoost model trained on other users to each target user with the user's
+eye-tracking and head-tracking data recorded by the built-in sensors of a head-mounted display. The main incremental personalization method adapts an XGBoost model trained on other users to each target user with the user's
 own Fast Motion Sickness Score (FMS) reports, evaluated under a chronological test-then-train protocol.
 
 ## Repository structure
